@@ -1,6 +1,4 @@
 # UVM-RAL-Based-Verification-of-APB-Register-Block
-UVM RAL-Based Verification of APB Register Block
-🚀 **Learning Milestone: UVM RAL-Based Verification of APB Register Block**
 
 As part of advancing my **Digital Design Verification skills**, I implemented a **UVM-based verification environment with UVM Register Abstraction Layer (RAL)** for an APB-based register block.
 
@@ -25,9 +23,6 @@ UVM architecture, APB protocol basics, RAL modeling, adapter (`reg2bus` / `bus2r
 This project strengthened my understanding of **how register-level verification is performed in real SoC environments using UVM RAL**.
 
 🔗 **EDA Playground:**
-(Add your link here)
+https://www.edaplayground.com/x/SsAq
 
-💻 **GitHub Repository:**
-(Add your repo link here)
 
-#UVM #SystemVerilog #DigitalVerification #VLSI #VerificationEngineer #RTLVerification #APB #LearningJourney
